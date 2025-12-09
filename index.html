@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMM Guide | Customer Mind Mining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h1>CMM Guide</h1>
+                <p class="subtitle">Customer Mind Mining</p>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" data-section="overview">
+                    <span class="icon">🏠</span> 개요 (Overview)
+                </button>
+                <button class="nav-item" data-section="modules">
+                    <span class="icon">📊</span> 분석 모듈 (Modules)
+                </button>
+                <button class="nav-item" data-section="data">
+                    <span class="icon">💾</span> 데이터 소개 (Data)
+                </button>
+                <button class="nav-item" data-section="guide">
+                    <span class="icon">📘</span> 활용 가이드 (Guide)
+                </button>
+                <button class="nav-item" data-section="trendReports">
+                    <span class="icon">📑</span> CMM 활용사례
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <p>© 2025 LG Electronics</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="breadcrumbs">
+                    <span id="current-section-name">개요</span>
+                </div>
+                <div class="actions">
+                    <button class="btn-primary"
+                        onclick="window.open('https://outlook.office.com/owa/calendar/CMM@lge.com/bookings/', '_blank')">예약하기</button>
+                </div>
+            </header>
+
+            <div id="content-area" class="content-scroll">
+                <!-- Content will be injected here via JS -->
+            </div>
+        </main>
+    </div>
+
+    <script src="js/content.js" charset="UTF-8"></script>
+    <script src="js/reports_data.js" charset="UTF-8"></script>
+    <script src="js/app.js" charset="UTF-8"></script>
+</body>
+
+</html>
